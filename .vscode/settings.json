@@ -22,5 +22,43 @@
     "*.chatmode.md": "markdown",
     "*.instructions.md": "markdown",
     "*.prompt.md": "markdown"
+  },
+  "inlineChat.accessibleDiffView": "on",
+  "inlineChat.enableV2": true,
+  "inlineChat.finishOnType": true,
+  "inlineChat.hideOnRequest": true,
+  "inlineChat.lineEmptyHint": true,
+  "inlineChat.notebookAgent": true,
+  "window.autoDetectColorScheme": false,
+  "window.closeWhenEmpty": true,
+  "remote.WSL.debug": true,
+  "remote.WSL.experimental.scriptLessStartup": true,
+  "remote.WSL.fileWatcher.polling": true,
+  "remote.WSL.fileWatcher.pollingInterval": 500,
+  "yaml.disableAdditionalProperties": true,
+  "yaml.disableDefaultProperties": true,
+  "yaml.format.singleQuote": true,
+  "yaml.keyOrdering": true,
+  "yaml.suggest.parentSkeletonSelectedFirst": true,
+  "yaml.trace.server": "verbose",
+  "editor.formatOnSave": true,
+  "files.autoSave": "onWindowChange",
+  "editor.defaultFormatter": "GitHub.copilot",
+  "editor.wordWrap": "on",
+  "editor.formatOnPaste": true,
+  "editor.aiStats.enabled": true,
+  "editor.allowVariableFontsInAccessibilityMode": true,
+  "editor.autoIndentOnPaste": true,
+  "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+  "editor.codeActions.triggerOnFocusChange": true,
+  "editor.columnSelection": true,
+  "editor.definitionLinkOpensInPeek": true,
+  "editor.dropIntoEditor.preferences": [
+    "markdown.link"
+  ],
+  "accessibility.signalOptions.debouncePositionChanges": true,
+  "microsoft-sovereign-cloud.environment": "USGovernment",
+  "microsoft-sovereign-cloud.customEnvironment": {
+    "resourceManagerEndpointUrl": ""
   }
 }
