@@ -60,5 +60,8 @@
   "microsoft-sovereign-cloud.environment": "USGovernment",
   "microsoft-sovereign-cloud.customEnvironment": {
     "resourceManagerEndpointUrl": ""
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
   }
 }
