@@ -5,3 +5,7 @@ Copilot-Processing.md
 # macOS system files
 .DS_Store
 *.tmp
+
+
+#Ignore vscode AI rules
+.github\instructions\codacy.instructions.md
